@@ -1,0 +1,93 @@
+# Czartoryski gift case plans
+
+One case holds one complete, full-size boat kit, unglued and unpainted. Checked on the computer only: **nobody has printed one yet**. Have someone qualified check the design before relying on it.
+
+## Size
+
+- Outside: 332 x 304 x 122 mm (13 1/8 x 12 x 4 3/4 in)
+- With grips and latches: about 360 x 321 mm (14 1/8 x 12 5/8 in)
+- Weight: about 2 kg empty, 5.2 kg (11.5 lb) packed
+
+## Layers, from the top
+
+1. **Lid**, held by four latches: instruction booklet and a foam sheet
+2. **Upper tray:** hull on the diagonal, small boat parts at the back left, tools at the front right
+3. **Under the hull:** stand, over the steel bars and felt. Glues, cups, toothpicks, gloves, sandpaper and scissors go in slots at the sides.
+4. **Lower tray:** deck on top, both masts and their rods diagonally under it, rigging parts beside them
+
+## Print the case
+
+Files are in the [print](print) folder. Tough PLA, no supports, no paint. Print each plate once per case.
+
+| Plate | Part | Color |
+|---|---|---|
+| 1 | Bottom | Navy |
+| 2 | Lid | Navy |
+| 3 | Lid plaque | White |
+| 4 | Upper tray | Teak brown |
+| 5 | Lower tray | Teak brown |
+| 6 | 4 latches, 2 finger grips, 2 booklet straps, 4 spacers | Navy, or teak brown as in the 3D model |
+
+Filament per case: 1,240 g navy, 710 g teak brown, 23 g white. For two cases: about 2.5 kg navy, 1.4 kg teak brown and 46 g white, plus about 10% spare.
+
+The bottom and lid leave only 4 mm of bed at each end, so use a brim of 3 mm at most. Large flat prints can lift at the corners: clean the bed well and watch the first layers.
+
+## Print the boats, no paint
+
+Files are in [boat/print-no-paint](../boat/print-no-paint), one color per plate.
+
+| File | Prints per boat |
+|---|---|
+| 1-hull-navy | 1 |
+| 2-stand-navy | 1 |
+| 3-deck-teak-brown | 1 |
+| 4-mast-silver-gray-print-twice | 2 |
+| 5-small-parts-white (cabin, cockpit, nameplate) | 1 |
+| 6-small-parts-silver-gray (wheel, winch collars, spreaders, boom, lantern) | 1 |
+
+## Buy for each case
+
+- 8 M3 x 16 and 4 M3 x 20 button head screws (ISO 7380), 12 M3 lock nuts. Marine-grade (A4/316) stainless looks best; avoid aluminum screws
+- 2 sheets of 3 mm craft foam, at least 324 x 296 mm
+- 6 small zip bags, double-sided tape, a little epoxy for the case itself
+
+## Pack in each kit
+
+**Boat parts:** 15 printed parts, 2 carbon fiber rods (3 x 400 mm), 47 mm boom rod, 2 steel bars (30 x 10 x 180 mm), 2 keel screws (2.9 x 16 mm), 8 m elastic cord (about 6.4 m is used), felt, and the wire rails and 10 stanchions, already cut and bent.
+
+**Assembly tools:** pin vise with 1.6, 1.8 and 2.5 mm bits, needle file, tweezers, small scissors, small Phillips screwdriver, 30-minute epoxy (25 ml twin syringe), thin super glue, 2 mixing cups, sticks, toothpicks, gloves, 6 mm tape, 120 and 240 grit sandpaper.
+
+**Printed instructions.** Print [the English booklet](../instructions/instructions-en-print.pdf) or [the Polish one](../instructions/instructions-pl-print.pdf) on 3 Letter sheets, both sides, flipped on the short edge, at 100%. Fold and staple in the middle.
+
+The tool pockets use typical sizes. **Buy and measure the tools before printing the upper tray.**
+
+## Build the case
+
+1. Bolt on the two finger grips, hollow side down (M3 x 16).
+2. Bolt on the four latches (M3 x 16). They should swing but stay where you leave them.
+3. Epoxy the plaque to the lid and the two booklet straps inside it. Glue only the straps' feet. Leave overnight.
+4. Cut both foam sheets to 324 x 296 mm, with notches for the four lid nuts. Cut a 236 x 170 mm window in one and tape it inside the lid.
+5. Fit the four lid studs (M3 x 20) through their spacers, rim outward, and tighten the lock nuts.
+
+## Pack it
+
+1. Lower tray, outside the case: masts head to tail, a carbon rod beside each, and the small rigging parts in their pockets. Lay the deck on top.
+2. Lower the full tray into the case, bow to the back right.
+3. Add the felt and steel bars, then set the stand over them.
+4. Fill the side slots. Keep both glues in closed zip bags, and put a guard on the scissors' points.
+5. Fill the upper tray, lower it in, and set the hull through its opening.
+6. Slip the booklet under the straps. Tape the second foam sheet along one edge, so it opens like a page.
+7. Press the lid down and click all four latches shut.
+
+Then turn the case over above a soft bed. If anything rattles, add foam there.
+
+## What was checked
+
+Simulation and estimates only.
+
+- Packed parts don't overlap, and the trays lift straight out past the latches, one after the other.
+- All plates fit the H2S bed.
+- Strength, with a required margin of 3 (all estimated passes). The lifting tests used 80 N (about 8 kg) of contents plus the bottom's own weight, about twice the real load: both grips 5.1, one grip 3.35, lid with all latches shut 5.2. One latch pulled at 60 N: 3.4. One grip pulled at 80 N: 3.3.
+- Lifted by one grip, the bottom bends about 16 mm, so **carry it by both grips**.
+
+**Not checked:** drops, other boxes stacked on top for a long time, latch wear and rattling. A fall onto a corner could break it. Keep it out of hot cars and direct sun, because heat softens PLA.
