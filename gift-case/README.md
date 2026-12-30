@@ -10,7 +10,7 @@ One case holds one complete, full-size boat kit, unglued and unpainted. Checked 
 
 ## Layers, from the top
 
-1. **Lid**, held by four latches: instruction booklet and a foam sheet
+1. **Lid**, held by four latches: instruction booklet, a tile with a QR code for these files and instructions, and a foam sheet
 2. **Upper tray:** hull on the diagonal, small boat parts at the back left, tools at the front right
 3. **Under the hull:** stand, over the steel bars and felt. Glues, cups, toothpicks, gloves, sandpaper and scissors go in slots at the sides.
 4. **Lower tray:** deck on top, both masts and their rods diagonally under it, rigging parts beside them
@@ -26,9 +26,12 @@ Files are in the [print](print) folder. Tough PLA, no supports, no paint. Print 
 | 3 | Lid plaque | White |
 | 4 | Upper tray | Teak brown |
 | 5 | Lower tray | Teak brown |
-| 6 | 4 latches, 2 finger grips, 2 booklet straps, 4 spacers | Navy, or teak brown as in the 3D model |
+| 6 | 4 latches, 2 finger grips, 2 booklet straps, 4 spacers | Teak brown |
+| 7 | QR code tile | White, then navy (see below) |
 
-Filament per case: 1,240 g navy, 710 g teak brown, 23 g white. For two cases: about 2.5 kg navy, 1.4 kg teak brown and 46 g white, plus about 10% spare.
+**Two-color tile.** Print plate 7 in white and change to navy for the raised code and words. In Bambu Studio, slice it, drag the layer slider to 2.0 mm (the first layer above the 1.8 mm white plate) and add a filament change there. Use 0.2 mm layers.
+
+Filament per case: 1,240 g navy, 710 g teak brown, about 40 g white. For two cases: about 2.5 kg navy, 1.4 kg teak brown and 80 g white, plus about 10% spare.
 
 The bottom and lid leave only 4 mm of bed at each end, so use a brim of 3 mm at most. Large flat prints can lift at the corners: clean the bed well and watch the first layers.
 
@@ -63,11 +66,12 @@ The tool pockets use typical sizes. **Buy and measure the tools before printing 
 
 ## Build the case
 
-1. Bolt on the two finger grips, hollow side down (M3 x 16).
+1. Bolt on the two finger grips, hollow side down (M3 x 20).
 2. Bolt on the four latches (M3 x 16). They should swing but stay where you leave them.
-3. Epoxy the plaque to the lid and the two booklet straps inside it. Glue only the straps' feet. Leave overnight.
-4. Cut both foam sheets to 324 x 296 mm, with notches for the four lid nuts. Cut a 236 x 170 mm window in one and tape it inside the lid.
-5. Fit the four lid studs (M3 x 20) through their spacers, rim outward, and tighten the lock nuts.
+3. Epoxy the plaque to the lid and the two booklet straps inside it. Glue only the straps' feet.
+4. Scan the QR tile with a phone. If it opens this project, epoxy it inside the lid, code facing you: centered along one long side, its edge 6 mm in from the wall. Leave everything overnight.
+5. Cut both foam sheets to 324 x 296 mm, with notches for the four lid nuts. Cut a 236 x 170 mm window in one, plus a 118 x 63 mm gap from that window to the edge for the QR tile, and tape it inside the lid.
+6. Fit the four lid studs (M3 x 16) through their spacers, rim outward, and tighten the lock nuts.
 
 ## Pack it
 
@@ -76,7 +80,7 @@ The tool pockets use typical sizes. **Buy and measure the tools before printing 
 3. Add the felt and steel bars, then set the stand over them.
 4. Fill the side slots. Keep both glues in closed zip bags, and put a guard on the scissors' points.
 5. Fill the upper tray, lower it in, and set the hull through its opening.
-6. Slip the booklet under the straps. Tape the second foam sheet along one edge, so it opens like a page.
+6. Slip the booklet under the straps. Tape the second foam sheet along the long edge opposite the QR tile, so it opens like a page.
 7. Press the lid down and click all four latches shut.
 
 Then turn the case over above a soft bed. If anything rattles, add foam there.
@@ -87,6 +91,7 @@ Simulation and estimates only.
 
 - Packed parts don't overlap, and the trays lift straight out past the latches, one after the other.
 - All plates fit the H2S bed.
+- The QR code opened the right address in 23 of 27 simulated photos. The four misses were small, blurry ones. A printed tile hasn't been scanned.
 - Strength, with a required margin of 3 (all estimated passes). The lifting tests used 80 N (about 8 kg) of contents plus the bottom's own weight, about twice the real load: both grips 5.1, one grip 3.35, lid with all latches shut 5.2. One latch pulled at 60 N: 3.4. One grip pulled at 80 N: 3.3.
 - Lifted by one grip, the bottom bends about 16 mm, so **carry it by both grips**.
 
