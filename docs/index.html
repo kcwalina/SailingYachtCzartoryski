@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>s/y Czartoryski: model 3D</title>
+<meta name="description" content="Obracany model 3D jachtu s/y Czartoryski. A 3D model of the sailing yacht Czartoryski that you can turn around.">
+<meta property="og:title" content="s/y Czartoryski: model 3D">
+<meta property="og:description" content="Obróć jacht i obejrzyj go z każdej strony. Turn the yacht and see it from every side.">
+<meta property="og:image" content="https://kcwalina.github.io/SailingYachtCzartoryski/preview.jpg">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><path d='M15 3v19H5zM17 6v16h9z' fill='%2317264d'/><path d='M3 24h26l-4 6H8z' fill='%23dc4a12'/></svg>">
+<style>
+*{box-sizing:border-box;margin:0}
+:root{--ink:#17264d;--soft:#4b587a;--line:#17264d33;--on:#17264d}
+html,body{height:100%}
+body{font:16px/1.4 system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:linear-gradient(#dfe8ee,#f3f1ea 62%,#dcd6c8);overflow:hidden}
+canvas{position:fixed;inset:0;width:100%;height:100%;display:block;touch-action:none;cursor:grab}
+canvas:active{cursor:grabbing}
+header,footer{position:fixed;left:0;right:0;pointer-events:none;display:flex;gap:12px;align-items:flex-start;justify-content:space-between}
+header{top:0;padding:max(16px,env(safe-area-inset-top)) 20px 0}
+footer{bottom:0;padding:0 20px max(16px,env(safe-area-inset-bottom));flex-direction:column;align-items:center;gap:10px}
+header>*,footer>*{pointer-events:auto}
+h1{font-size:clamp(22px,4vw,32px);line-height:1.1;letter-spacing:-.01em}
+header p{color:var(--soft);font-size:14px;margin-top:4px;max-width:34ch}
+button{font:inherit;font-size:15px;color:var(--ink);background:#fffffff0;border:1px solid var(--line);border-radius:10px;min-height:44px;padding:0 14px;cursor:pointer}
+button:hover{background:#fff}
+button[aria-pressed=true]{background:var(--on);border-color:var(--on);color:#fff}
+button:focus-visible,a:focus-visible,canvas:focus-visible{outline:3px solid #dc4a12;outline-offset:2px}
+canvas:focus-visible{outline-offset:-4px}
+.bar{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+.links{font-size:13px;color:var(--soft);text-align:center;background:#f6f4eee0;border-radius:8px;padding:4px 10px}
+.links a{color:inherit}
+#msg{position:fixed;inset:0;display:grid;place-content:center;text-align:center;pointer-events:none;color:var(--soft);padding:24px}
+#msg img{max-width:min(90vw,640px);border-radius:10px;margin-top:12px}
+</style>
+<script type="importmap">{"imports":{"three":"./lib/three.module.min.js"}}</script>
+</head>
+<body>
+<canvas id="c" tabindex="0" aria-label="Model 3D jachtu"></canvas>
+<div id="msg" role="status"></div>
+<header>
+  <div><h1>s/y Czartoryski</h1><p data-t="sub"></p></div>
+  <button id="lang" type="button"></button>
+</header>
+<footer>
+  <div class="bar">
+    <button type="button" data-g="sails" aria-pressed="false" data-t="sails"></button>
+    <button type="button" data-g="rig" aria-pressed="true" data-t="rig"></button>
+    <button type="button" id="deck" data-t="deck"></button>
+    <button type="button" id="whole" data-t="whole"></button>
+  </div>
+  <p class="links"><span data-t="hint"></span> <a href="https://github.com/kcwalina/SailingYachtCzartoryski" data-t="repo"></a></p>
+</footer>
+<script type="module">
+const T={
+ pl:{sub:'Stalowy szkuner sztakslowy typu Horn 30. Projekt modelu w wersji roboczej.',sails:'Żagle',rig:'Maszty',deck:'Pokład z bliska',whole:'Cały jacht',hint:'Przeciągnij, aby obrócić. Kółkiem lub dwoma palcami przybliżysz.',repo:'Projekt na GitHubie',load:'Wczytywanie modelu…',fail:'Nie udało się pokazać modelu 3D w tej przeglądarce. Tak wygląda jacht:',other:'English',aria:'Model 3D jachtu. Strzałki obracają, plus i minus przybliżają i oddalają.'},
+ en:{sub:'A steel staysail schooner of the Horn 30 class. The model is a work in progress.',sails:'Sails',rig:'Masts',deck:'Deck close up',whole:'Whole yacht',hint:'Drag to turn. Scroll or pinch to zoom.',repo:'The project on GitHub',load:'Loading the model…',fail:'This browser couldn’t show the 3D model. This is the yacht:',other:'Polski',aria:'3D model of the yacht. Arrow keys turn it, plus and minus zoom.'}};
+const $=s=>document.querySelector(s), msg=$('#msg'), canvas=$('#c');
+let lang=(new URLSearchParams(location.search).get('lang')||navigator.language||'pl').startsWith('pl')?'pl':'en', state='load';
+function words(){
+  document.documentElement.lang=lang;
+  document.querySelectorAll('[data-t]').forEach(e=>e.textContent=T[lang][e.dataset.t]);
+  $('#lang').textContent=T[lang].other; $('#lang').lang=lang==='pl'?'en':'pl'; canvas.setAttribute('aria-label',T[lang].aria);
+  msg.textContent=state?T[lang][state]:'';
+  if(state==='fail'){const i=new Image();i.src='preview.jpg';i.alt='s/y Czartoryski';msg.append(i)}
+}
+$('#lang').onclick=()=>{lang=lang==='pl'?'en':'pl';words()}; words();
+try{
+  const THREE=await import('three'), {OrbitControls}=await import('./lib/OrbitControls.js'), {GLTFLoader}=await import('./lib/loaders/GLTFLoader.js'), {RoomEnvironment}=await import('./lib/RoomEnvironment.js');
+  const r=new THREE.WebGLRenderer({canvas,antialias:true,alpha:true}); r.setPixelRatio(Math.min(devicePixelRatio,2)); r.toneMapping=THREE.ACESFilmicToneMapping; r.toneMappingExposure=1.0; r.shadowMap.enabled=true; r.shadowMap.type=THREE.PCFSoftShadowMap;
+  const scene=new THREE.Scene(), pm=new THREE.PMREMGenerator(r); scene.environment=pm.fromScene(new RoomEnvironment(),.04).texture; scene.environmentIntensity=.55;
+  const sun=new THREE.DirectionalLight('#fff1dc',2.6); sun.position.set(-.35,.75,.55); sun.target.position.set(0,.1,0); sun.castShadow=true; sun.shadow.mapSize.set(2048,2048); Object.assign(sun.shadow.camera,{left:-.36,right:.36,top:.4,bottom:-.36,near:.1,far:1.8}); sun.shadow.bias=-.0002; sun.shadow.normalBias=.0006; scene.add(sun,sun.target);
+  const cam=new THREE.PerspectiveCamera(32,1,.01,10), ctl=new OrbitControls(cam,canvas); ctl.enableDamping=true; ctl.dampingFactor=.08; ctl.minDistance=.12; ctl.maxDistance=2.6; ctl.maxPolarAngle=Math.PI*.62; ctl.autoRotateSpeed=.9; ctl.zoomSpeed=.8;
+  const g={}; const gltf=await new GLTFLoader().loadAsync('czartoryski.glb'); scene.add(gltf.scene);
+  gltf.scene.children.forEach(o=>g[o.name]=o); gltf.scene.traverse(o=>{if(o.isMesh){o.castShadow=true;o.receiveShadow=true}});
+  const box=new THREE.Box3().setFromObject(gltf.scene), floor=new THREE.Mesh(new THREE.CircleGeometry(1.2,64),new THREE.ShadowMaterial({opacity:.22})); floor.rotation.x=-Math.PI/2; floor.position.y=box.min.y; floor.receiveShadow=true; scene.add(floor);
+  g.sails.visible=false;
+  let fly=null, view='whole'; const V=(x,y,z)=>new THREE.Vector3(x,y,z), calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function place(name){
+    if(name==='deck'){const k=Math.max(1,.95/cam.aspect);return{t:V(-.085,.045,0),p:V(-.085,.045,0).add(V(-.24,.19,.20).multiplyScalar(k))}}
+    const t=V(0,(box.min.y+box.max.y)/2-.035,0), h=box.max.y-box.min.y, tan=Math.tan(cam.fov*Math.PI/360), d=Math.max(h*.5*1.46/tan,.2*1.08/(tan*cam.aspect));
+    return{t,p:t.clone().add(V(-.52,.24,.82).normalize().multiplyScalar(d))}
+  }
+  function go(name,now){view=name; const a=place(name); ctl.autoRotate=false; if(now||calm){cam.position.copy(a.p);ctl.target.copy(a.t);fly=null}else fly={a,p:cam.position.clone(),t:ctl.target.clone(),s:performance.now()}}
+  let touched=false; const stop=()=>{touched=true;fly=null;ctl.autoRotate=false}; canvas.addEventListener('pointerdown',stop); canvas.addEventListener('wheel',stop,{passive:true});
+  function size(){const w=innerWidth,h=innerHeight;r.setSize(w,h,false);cam.aspect=w/h;cam.updateProjectionMatrix();if(!touched)go(view,true),ctl.autoRotate=!calm&&view==='whole'}
+  addEventListener('resize',size); size();
+  document.querySelectorAll('[data-g]').forEach(b=>b.onclick=()=>{const on=b.getAttribute('aria-pressed')!=='true',set=(k,v)=>{g[k].visible=v;$(`[data-g=${k}]`).setAttribute('aria-pressed',v)};set(b.dataset.g,on);if(b.dataset.g==='sails'&&on)set('rig',true);if(b.dataset.g==='rig'&&!on)set('sails',false)});
+  $('#deck').onclick=()=>{touched=false;go('deck')}; $('#whole').onclick=()=>{touched=false;go('whole')};
+  canvas.addEventListener('keydown',e=>{const o=cam.position.clone().sub(ctl.target),s=new THREE.Spherical().setFromVector3(o);const k={ArrowLeft:()=>s.theta-=.12,ArrowRight:()=>s.theta+=.12,ArrowUp:()=>s.phi=Math.max(.05,s.phi-.1),ArrowDown:()=>s.phi=Math.min(ctl.maxPolarAngle,s.phi+.1),'+':()=>s.radius*=.9,'=':()=>s.radius*=.9,'-':()=>s.radius*=1.1}[e.key];if(!k)return;e.preventDefault();stop();k();s.radius=Math.min(ctl.maxDistance,Math.max(ctl.minDistance,s.radius));cam.position.copy(ctl.target).add(o.setFromSpherical(s))});
+  state=''; words(); window.viewer={g,cam,ctl};
+  r.setAnimationLoop(()=>{if(fly){let k=Math.min(1,(performance.now()-fly.s)/900);const e=k*k*(3-2*k);cam.position.lerpVectors(fly.p,fly.a.p,e);ctl.target.lerpVectors(fly.t,fly.a.t,e);if(k===1)fly=null}ctl.update();r.render(scene,cam)});
+}catch(e){console.error(e);state='fail';words()}
+</script>
+</body>
+</html>
