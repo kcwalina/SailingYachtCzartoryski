@@ -4,6 +4,8 @@
 
 ![Deck and cockpit](../images/painted-deck.jpg)
 
+*The picture shows version 2. The colors and steps below are still for version 1, which matches the current print files.*
+
 | Area | Color | Approximate shade |
 |---|---|---|
 | Hull above the stripe, stand | Navy | `#1b2a55` |

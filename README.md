@@ -6,7 +6,7 @@
 
 A 3D-printed display model of the sailing yacht *Czartoryski*, a steel Horn 30 rigged as a staysail schooner. The hull prints in one piece, 330 mm long. On its stand the model is about 50 cm tall.
 
-*The pictures are computer renders. This version hasn't been printed and built yet, so test the fit before gluing. If you build one, please share what you find.*
+*The pictures are computer renders of version 2, which follows photos from the yacht's first year. The print files, booklets and painting guide here are still version 1, with different colors and an older deckhouse and cockpit. New files are on the way. Neither version has been printed and built yet, so test the fit before gluing. If you build one, please share what you find.*
 
 ## What's here
 

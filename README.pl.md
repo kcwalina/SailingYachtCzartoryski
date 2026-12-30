@@ -6,7 +6,7 @@
 
 Model kolekcjonerski jachtu s/y *Czartoryski* do druku 3D. Pierwowzór to stalowy Horn 30 otaklowany jako szkuner sztakslowy. Kadłub drukuje się w jednym kawałku i ma 330 mm długości. Na podstawce model ma około 50 cm wysokości.
 
-*Ilustracje to wizualizacje komputerowe. Ta wersja nie została jeszcze wydrukowana i złożona, dlatego przed klejeniem przymierz części. Jeśli zbudujesz model, podziel się uwagami.*
+*Ilustracje to wizualizacje komputerowe wersji 2, opartej na zdjęciach z pierwszego roku jachtu. Pliki do druku, instrukcje i opis malowania to nadal wersja 1, z innymi kolorami oraz starszą nadbudówką i kokpitem. Nowe pliki są w przygotowaniu. Żadna z wersji nie została jeszcze wydrukowana i złożona, dlatego przed klejeniem przymierz części. Jeśli zbudujesz model, podziel się uwagami.*
 
 ## Co tu jest
 

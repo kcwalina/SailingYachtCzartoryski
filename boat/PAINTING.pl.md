@@ -4,6 +4,8 @@
 
 ![Pokład i kokpit](../images/painted-deck.jpg)
 
+*Ilustracja pokazuje wersję 2. Kolory i kolejność pracy poniżej dotyczą nadal wersji 1, zgodnej z obecnymi plikami do druku.*
+
 | Miejsce | Kolor | Przybliżony odcień |
 |---|---|---|
 | Kadłub nad paskiem, podstawka | Granatowy | `#1b2a55` |
