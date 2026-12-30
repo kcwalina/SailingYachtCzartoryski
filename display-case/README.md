@@ -4,7 +4,7 @@ Final design, December 29, 2026. It has been checked on the computer, but **nobo
 
 ## Do these first
 
-1. **Build the boat and measure it**, including rigging and sails. The case allows for a boat 333 mm long, 151 mm wide and 499 mm tall, stand included. The tightest gap is only 9.6 mm, above the masts.
+1. **Build the boat and measure it**, including rigging and sails. The case was checked around the first version of the boat, 333 mm long, 151 mm wide and 499 mm tall with its stand, with only 9.6 mm to spare above the masts. The current boat is lower and a little longer: about 343 x 150 x 484 mm, with the flag. That is within the clear space below, but lifting the cover over it has not been checked again.
 2. **Print one corner post** and try a piece of your acrylic in its groove. It should slide by hand.
 3. **Check the furniture.** The case screws down, so it needs a solid wooden top at least 25 mm (1 in) thick.
 

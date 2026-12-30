@@ -1,5 +1,7 @@
 # Czartoryski gift case plans
 
+> **Don't print this case yet.** Its trays were shaped around the first version of the boat, which had 15 printed parts. The current boat has 30, and the fit has not been checked. The case, packing list and booklet links below will be updated once the boat is final.
+
 One case holds one complete, full-size boat kit, unglued and unpainted. Checked on the computer only: **nobody has printed one yet**. Have someone qualified check the design before relying on it.
 
 ## Size
@@ -37,16 +39,9 @@ The bottom and lid leave only 4 mm of bed at each end, so use a brim of 3 mm at 
 
 ## Print the boats, no paint
 
-Files are in [boat/print-no-paint](../boat/print-no-paint), one color per plate.
+Files are in [boat/print-no-paint](../boat/print-no-paint).
 
-| File | Prints per boat |
-|---|---|
-| 1-hull-navy | 1 |
-| 2-stand-navy | 1 |
-| 3-deck-teak-brown | 1 |
-| 4-mast-silver-gray-print-twice | 2 |
-| 5-small-parts-white (cabin, cockpit, nameplate) | 1 |
-| 6-small-parts-silver-gray (wheel, winch collars, spreaders, boom, lantern) | 1 |
+The [parts list](../boat/PARTS.md) has the files, colors and times.
 
 ## Buy for each case
 

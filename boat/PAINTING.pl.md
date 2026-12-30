@@ -4,27 +4,39 @@
 
 ![Pokład i kokpit](../images/painted-deck.jpg)
 
-*Ilustracja pokazuje wersję 2. Kolory i kolejność pracy poniżej dotyczą nadal wersji 1, zgodnej z obecnymi plikami do druku.*
+Kolory odtworzono według zdjęć z pierwszego roku jachtu. Użyj plików w jednym kolorze z folderu [print-for-painting](print-for-painting).
 
 | Miejsce | Kolor | Przybliżony odcień |
 |---|---|---|
-| Kadłub nad paskiem, podstawka | Granatowy | `#1b2a55` |
-| Pasek, listwa burtowa, nadbudówka, kokpit, tabliczka | Ciepła biel | `#f4f1e8` |
-| Poniżej paska, kil, ster | Czerwonobrązowy | `#8e2b25` |
-| Pokład | Jasnobrązowy, między klepkami ciemny brąz | `#b8864f`, `#2f2620` |
-| Maszty, bom, salingi, kabestany, koło sterowe | Aluminium | `#d9dcdf` |
-| Okna, litery na tabliczce | Granatowy | `#1b2a55` |
+| Kadłub nad linią wodną, ściany nadbudówki | Pomarańczowy | `#e2601f` |
+| Kadłub pod linią wodną | Ciemnoniebieski | `#23407f` |
+| Pasy na burtach i napisy | Prawie czarny | `#20242c` |
+| Okna, otwarta zejściówka | Prawie czarny | `#22262c` |
+| Klepki pokładu, dachu i kokpitu | Jasnobrązowy, między klepkami ciemny brąz | `#b8864f`, `#2f2620` |
+| Listwa burtowa, krawędź dachu, zrębnica, zamknięte drzwi zejściówki | Mahoniowy brąz | `#8a4b25` |
+| Ramy skyluków, pokrywy | Żółty, ciemnoszary | `#d8b23c`, `#4a4a44` |
+| Ściany kokpitu | Ciepła biel | `#f4f1e8` |
+| Maszty, bom, salingi, kabestany, okucia pokładu | Aluminium | `#d9dcdf` |
+| Koło sterowe | Polerowana stal | `#d3d7da` |
+| Kompasy, szkło jasnozielone | Ciemny szarozielony | `#3a3f3c`, `#8fa79a` |
+| Tratwa ratunkowa | Jasnoszary | `#c6c8c4` |
+| Podstawka | Granatowy | `#1b2a55` |
 
-Potrzebne będą: podkład wypełniający, drobna szpachlówka, farby akrylowe w sprayu w tych kolorach, satynowy lakier bezbarwny, taśma maskująca 2 i 6 mm, papier ścierny 240, 400 i 600, cienki pędzelek i ciemnobrązowy wash. Maluj na zewnątrz lub przy dobrej wentylacji i załóż maskę.
+Potrzebne będą: podkład wypełniający, drobna szpachlówka, farby akrylowe w sprayu do dużych powierzchni, małe farby akrylowe do szczegółów, czarny marker z farbą, satynowy lakier bezbarwny, taśma maskująca 2 i 6 mm, papier ścierny 120, 240, 400 i 600, cienki pędzelek i ciemnobrązowy wash. Maluj na zewnątrz lub przy dobrej wentylacji i załóż maskę.
 
-Kolejność pracy:
+## Kadłub i pokład
 
 1. Przyklej pokład do kadłuba. Zaszpachluj spoinę i zeszlifuj ją na gładko, aż do ostrych krawędzi kadłuba, ale nie przez nie.
 2. Zatkaj otwory kawałkami wykałaczek. Nałóż podkład, przeszlifuj papierem 400 i nałóż podkład ponownie.
-3. Pomaluj kadłub i listwę burtową na biało. Zostaw na noc.
-4. Zamaskuj pasek wzdłuż dwóch cienkich linii na kadłubie. Pod nim maluj na czerwonobrązowo, potem nad nim na granatowo. Zdejmij taśmę, gdy ostatnia warstwa jest jeszcze miękka.
-5. Zamaskuj listwę i pomaluj pokład na jasny brąz. Gdy wyschnie, wprowadź pędzelkiem ciemny wash w linie między klepkami i przetrzyj wzdłuż klepek.
-6. Pomaluj luki i kabestany, a na koniec nałóż dwie warstwy lakieru satynowego.
-7. Nadbudówkę, kokpit, koło sterowe, podstawkę i tabliczkę pomaluj przed przyklejeniem. Maszty najpierw uzbrój, a potem pomaluj. Dolne 26 mm każdego masztu zabezpiecz taśmą.
+3. Pomaluj cały kadłub na pomarańczowo, aż poniżej rowka linii wodnej. Zostaw na noc.
+4. Naklej taśmę wzdłuż rowka, po stronie pomarańczowej, i zakryj wszystko powyżej. Pomaluj dno, kil i ster na ciemnoniebiesko. Zdejmij taśmę, gdy ostatnia warstwa jest jeszcze miękka.
+5. Zakryj pomarańczowy i pomaluj listwę burtową na mahoniowy brąz.
+6. Wypełnij markerem wgłębione napisy i pasy na obu burtach i na rufie. Okrągłe bulaje zostają pomarańczowe.
+7. Zamaskuj listwę i pomaluj pokład na jasny brąz. Gdy wyschnie, wprowadź pędzelkiem ciemny wash w linie między klepkami i przetrzyj wzdłuż klepek.
+8. Pomaluj skyluki, kabestany i okucia, a na koniec nałóż dwie warstwy lakieru satynowego.
+
+## Małe części
+
+Nadbudówkę, dach, kokpit, pokład kokpitu, zrębnicę, koło sterowe, tratwę, kompas i podstawkę pomaluj przed przyklejeniem. Maszty najpierw uzbrój, a potem pomaluj. Dolne 26 mm każdego masztu zabezpiecz taśmą, a bloczki pomaluj na ciemnoszaro.
 
 Nie maluj powierzchni klejenia, a przed montażem ponownie oczyść otwory.
