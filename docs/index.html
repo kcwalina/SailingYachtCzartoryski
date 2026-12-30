@@ -71,7 +71,7 @@ try{
   const scene=new THREE.Scene(), pm=new THREE.PMREMGenerator(r); scene.environment=pm.fromScene(new RoomEnvironment(),.04).texture; scene.environmentIntensity=.55;
   const sun=new THREE.DirectionalLight('#fff1dc',2.6); sun.position.set(-.35,.75,.55); sun.target.position.set(0,.1,0); sun.castShadow=true; sun.shadow.mapSize.set(2048,2048); Object.assign(sun.shadow.camera,{left:-.36,right:.36,top:.4,bottom:-.36,near:.1,far:1.8}); sun.shadow.bias=-.0002; sun.shadow.normalBias=.0006; scene.add(sun,sun.target);
   const cam=new THREE.PerspectiveCamera(32,1,.01,10), ctl=new OrbitControls(cam,canvas); ctl.enableDamping=true; ctl.dampingFactor=.08; ctl.minDistance=.12; ctl.maxDistance=2.6; ctl.maxPolarAngle=Math.PI*.62; ctl.autoRotateSpeed=.9; ctl.zoomSpeed=.8;
-  const g={}; const gltf=await new GLTFLoader().loadAsync('czartoryski.glb?v=3'); scene.add(gltf.scene);
+  const g={}; const gltf=await new GLTFLoader().loadAsync('czartoryski.glb?v=4'); scene.add(gltf.scene);
   gltf.scene.children.forEach(o=>g[o.name]=o); gltf.scene.traverse(o=>{if(o.isMesh){o.castShadow=true;o.receiveShadow=true}});
   const box=new THREE.Box3().setFromObject(gltf.scene), floor=new THREE.Mesh(new THREE.CircleGeometry(1.2,64),new THREE.ShadowMaterial({opacity:.22})); floor.rotation.x=-Math.PI/2; floor.position.y=box.min.y; floor.receiveShadow=true; scene.add(floor);
   g.sails.visible=false;
