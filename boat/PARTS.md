@@ -4,6 +4,8 @@
 
 ## Print: 30 parts
 
+![All the parts, with file names](images/parts.jpg)
+
 Hull, deck, 2 masts, stand, deckhouse walls, deckhouse roof, cockpit, cockpit platform, cockpit coaming, boom, 2 boom plates, 2 spreaders, 2 winch collars, 8 halyard winches, 2 mastheads, steering wheel, life raft, roof compass. The small-parts plates hold 10 halyard winches, so you have 2 spares. Settings are in the [README](../README.md#printing).
 
 **Color version**, in [print-no-paint](print-no-paint). Print each file once. Weights include color-change waste.
@@ -45,6 +47,10 @@ Times and weights are slicer estimates.
 **Tools:** pin vise with 1.6, 1.8 and 2.5 mm bits, needle file, 120 and 240 grit sandpaper, tweezers, scissors, small screwdriver, tape, hard-wire cutters, round-nose pliers, fine-tooth hacksaw, ruler, gloves and safety glasses.
 
 ## Wire parts, 1.5 mm
+
+![Wire shapes with dimensions](images/wires.svg)
+
+*Dimensions in mm. 1: bow top rail. 2: bow hoop. 3: stern top rail. 4: stern hoop. 5: mast hoops. 6: compass hoop. 7: stanchions. 8: boom pin. Rails 1 and 3 are shown from above (the eye), with the side view below.*
 
 Work outward from the middle of each wire, with bends of about 3 mm radius. File the ends round. The height includes the part of the leg that goes into the deck.
 

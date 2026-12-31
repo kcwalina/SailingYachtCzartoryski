@@ -13,6 +13,10 @@ Model kolekcjonerski jachtu s/y *Czartoryski* do druku 3D. Pierwowzór to stalow
 | ![Pokład i kokpit](images/painted-deck.jpg) | ![Maszt, kabestany i bom](images/painted-fittings.jpg) |
 | ![Rufa](images/painted-stern.jpg) | ![Dziób](images/painted-bow.jpg) |
 
+| Z żaglami | W gablocie | Zestaw w pudełku |
+|---|---|---|
+| [![](images/with-sails.jpg)](boat/sails) | [![](display-case/images/case.jpg)](display-case) | [![](gift-case/images/open.jpg)](gift-case) |
+
 *Ilustracje to wizualizacje komputerowe pomalowanego modelu. Projekt sprawdza jeszcze jeden z budowniczych jachtu, więc szczegóły mogą się zmienić. Nikt nie złożył jeszcze całego modelu, dlatego przed klejeniem przymierz części. Jeśli go zbudujesz, podziel się uwagami.*
 
 ## Co tu jest

@@ -4,6 +4,8 @@
 
 ## Do wydrukowania: 30 części
 
+![Wszystkie części z nazwami plików](images/parts.jpg)
+
 Kadłub, pokład, 2 maszty, podstawka, ściany nadbudówki, dach nadbudówki, kokpit, pokład kokpitu, zrębnica kokpitu, bom, 2 blachy bomu, 2 salingi, 2 kołnierze kabestanów, 8 kabestanów fałowych, 2 głowice masztów, koło sterowe, tratwa ratunkowa, kompas na dach. Na płycie z małymi częściami jest 10 kabestanów, czyli 2 zapasowe. Ustawienia druku są w pliku [README](../README.pl.md#druk).
 
 **Wersja kolorowa**, folder [print-no-paint](print-no-paint). Każdy plik drukuje się raz. Masa obejmuje odpad przy zmianie kolorów.
@@ -45,6 +47,10 @@ Czasy i masy to szacunki programu do cięcia modeli.
 **Narzędzia:** wiertarka ręczna z wiertłami 1,6, 1,8 i 2,5 mm, pilnik iglak, papier ścierny 120 i 240, pęseta, nożyczki, mały śrubokręt, taśma, szczypce do cięcia twardego drutu, szczypce okrągłe, piłka do metalu z drobnymi zębami, linijka, rękawiczki i okulary ochronne.
 
 ## Części z drutu 1,5 mm
+
+![Kształty drutów z wymiarami](images/wires.svg)
+
+*Wymiary w mm. 1: górna poręcz kosza dziobowego. 2: pałąk dziobowy. 3: górna poręcz kosza rufowego. 4: pałąk rufowy. 5: pałąki przy maszcie. 6: pałąk kompasu. 7: słupki relingu. 8: sworzeń bomu. Poręcze 1 i 3 pokazano z góry (oko), a niżej z boku.*
 
 Gnij każdy drut od środka na zewnątrz, promieniem około 3 mm. Zaokrąglij końce pilnikiem. Wysokość obejmuje część nóżki wchodzącą w pokład.
 

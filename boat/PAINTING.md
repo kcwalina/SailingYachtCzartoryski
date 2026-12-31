@@ -26,6 +26,10 @@ You need filler primer, fine spot putty, acrylic sprays for the large areas, sma
 
 ## Hull and deck
 
+![Four stages of painting the hull](images/painting-stages.jpg)
+
+*1: primer (step 2). 2: orange all over (step 3). 3: blue below the waterline (step 4). 4: rail, bands, deck and fittings (steps 5 to 8).*
+
 1. Glue the deck to the hull. Fill the seam with putty and sand it smooth, up to the sharp hull edges but not over them.
 2. Plug the holes with bits of toothpick. Prime, sand with 400 grit, and prime again.
 3. Spray the whole hull orange, down past the waterline groove. Leave it overnight.

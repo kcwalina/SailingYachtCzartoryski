@@ -1,5 +1,13 @@
 # Czartoryski display case plans
 
+![The model in its display case](images/case.jpg)
+
+| Base and floor | Lifting the cover |
+|---|---|
+| ![Close view of the base](images/detail.jpg) | ![The cover lifted off the base](images/cover-lifted.jpg) |
+
+*Computer renders, not photographs.*
+
 Final design, December 29, 2026. It has been checked on the computer, but **nobody has built one yet**. Have someone qualified check the design before using it.
 
 ## Do these first
@@ -20,6 +28,10 @@ Buy or cut the acrylic only after steps 1 and 2.
 - The clear cover lifts straight off a navy base with a teak-look floor.
 - Weight with the boat: about 13.8 kg (30 lb). The cover alone is about 3 kg.
 
+![The parts of the case, drawn apart](images/overview.jpg)
+
+*1: top panel. 2: top rims. 3: corner posts. 4: side panels. 5: bottom rails. 6: floor boards. 7: base bars and floor bearers. 8: steel bars. 9: plywood foot, with felt strips under it.*
+
 ## Acrylic (one case)
 
 Clear acrylic, 1/8 in (3 mm), straight cuts only.
@@ -34,17 +46,7 @@ If a shop cuts them, ask for "up to 1/64 in (0.5 mm) under, none over".
 
 **One case fits on one 24 x 48 in sheet:**
 
-```
-0            20 3/16       40 3/8        48 in
-+-------------+-------------+------------+
-| front       | back        | top        |
-| 14 7/8 wide | 14 7/8 wide | 7 1/8 x    |
-|             |             | 14 15/16   |
-+-------------+-------------+------------+
-| end         | end         | spare      |
-| 7 1/16 wide | 7 1/16 wide |            |
-+-------------+-------------+------------+
-```
+![Cutting plan for one sheet](images/acrylic.svg)
 
 This uses 47 3/4 of the 48 in, counting two 1/8 in saw cuts, so measure carefully.
 
@@ -102,6 +104,11 @@ Tools: plastic scoring knife, metal straightedge (24 in or longer), two clamps, 
 2. **Top rims:** upside down on wax paper, epoxy both long rims to one end rim. Set the other end rim in dry to keep things square, then remove it the next day.
 3. **Paint:** mask the post sockets, unglued joints, the last 15 mm of each post, and the top of the base. Prime, sand, and spray thin navy coats on everything but the floor boards. Dry two days.
 4. **Weight:** turn the base over. Lay the eight steel bars in the notches, two deep, with epoxy between them. Epoxy on the plywood, lining up its four holes, then add the felt. Leave overnight. **Don't leave out the steel or trim the plywood: they keep the case from tipping.**
+
+   ![The steel bars going into the base, seen from below](images/base-weights.jpg)
+
+   *Seen from below. A: the eight steel bars, in two layers. B: a floor bearer.*
+
 5. **Floor:** turn the base upright (about 9 kg) and epoxy down the three floor boards, grooves up.
 6. **Top panel:** peel its film and slide it into the upside-down rims. Epoxy on the last rim and run a thin bead of silicone around the gap. Leave a day.
 7. **Posts:** build the cover upside down from here. Dry-fit everything first. Epoxy the posts into the top sockets and use the dry panels to line them up. Leave overnight, then lift the panels out.

@@ -1,6 +1,8 @@
 # Czartoryski gift case plans
 
-> **Don't print this case yet.** Its trays were shaped around the first version of the boat, which had 15 printed parts. The current boat has 30, and the fit has not been checked. The case, packing list and booklet links below will be updated once the boat is final.
+![The open case with a boat kit inside](images/open.jpg)
+
+> **Don't print this case yet.** Its trays were shaped around the first version of the boat, which had 15 printed parts. The current boat has 30, and the fit has not been checked. A few tool pockets are also too short (see [What was checked](#what-was-checked)). The case, packing list and booklet links below will be updated once the boat is final.
 
 One case holds one complete, full-size boat kit, unglued and unpainted. Checked on the computer only: **nobody has printed one yet**. Have someone qualified check the design before relying on it.
 
@@ -10,12 +12,22 @@ One case holds one complete, full-size boat kit, unglued and unpainted. Checked 
 - With grips and latches: about 360 x 321 mm (14 1/8 x 12 5/8 in)
 - Weight: about 2 kg empty, 5.2 kg (11.5 lb) packed
 
+| Closed | Unpacked |
+|---|---|
+| ![The closed case](images/closed.jpg) | ![The trays beside the case](images/unpacked.jpg) |
+
+*Computer renders. They show the current hull and deck, but the other small parts and the pockets are from the earlier version.*
+
 ## Layers, from the top
 
+![The layers of the case, drawn apart](images/layers.jpg)
+
 1. **Lid**, held by four latches: instruction booklet, a tile with a QR code for these files and instructions, and a foam sheet
-2. **Upper tray:** hull on the diagonal, small boat parts at the back left, tools at the front right
-3. **Under the hull:** stand, over the steel bars and felt. Glues, cups, toothpicks, gloves, sandpaper and scissors go in slots at the sides.
-4. **Lower tray:** deck on top, both masts and their rods diagonally under it, rigging parts beside them
+2. **Hull**, set diagonally in the opening of the upper tray
+3. **Upper tray:** small boat parts at the back left, tools at the front right
+4. **Stand, steel bars and felt**, under the hull
+5. **Lower tray:** deck on top, both masts and their rods diagonally under it, rigging parts beside them
+6. **Bottom**, with slots at the sides for glues, cups, toothpicks, gloves, sandpaper and scissors
 
 ## Print the case
 
@@ -84,7 +96,8 @@ Then turn the case over above a soft bed. If anything rattles, add foam there.
 
 Simulation and estimates only.
 
-- Packed parts don't overlap, and the trays lift straight out past the latches, one after the other.
+- The trays lift straight out past the latches, one after the other.
+- **Known problem:** the stirring sticks, sandpaper, gloves, tweezers and epoxy syringe are 2 to 4.5 mm too long for their places and reach into the case wall. The screwdriver and needle file touch it by less than 1 mm. This has to be fixed before anyone prints the case. An earlier version of this page wrongly said that nothing overlaps.
 - All plates fit the H2S bed.
 - The QR code opened the right address in 23 of 27 simulated photos. The four misses were small, blurry ones. A printed tile hasn't been scanned.
 - Strength, with a required margin of 3 (all estimated passes). The lifting tests used 80 N (about 8 kg) of contents plus the bottom's own weight, about twice the real load: both grips 5.1, one grip 3.35, lid with all latches shut 5.2. One latch pulled at 60 N: 3.4. One grip pulled at 80 N: 3.3.

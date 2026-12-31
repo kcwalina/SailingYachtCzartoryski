@@ -13,6 +13,10 @@ A 3D-printed display model of the sailing yacht *Czartoryski*, a steel Horn 30 r
 | ![Deck and cockpit](images/painted-deck.jpg) | ![Mast, winches and boom](images/painted-fittings.jpg) |
 | ![Stern](images/painted-stern.jpg) | ![Bow](images/painted-bow.jpg) |
 
+| With sails | In the display case | As a gift kit |
+|---|---|---|
+| [![](images/with-sails.jpg)](boat/sails) | [![](display-case/images/case.jpg)](display-case) | [![](gift-case/images/open.jpg)](gift-case) |
+
 *The pictures are computer renders of a painted model. The design is still being reviewed by one of the yacht's builders, so details may change. Nobody has built a complete model yet, so test the fit before gluing. If you build one, please share what you find.*
 
 ## What's here

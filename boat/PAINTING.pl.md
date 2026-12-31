@@ -26,6 +26,10 @@ Potrzebne będą: podkład wypełniający, drobna szpachlówka, farby akrylowe w
 
 ## Kadłub i pokład
 
+![Cztery etapy malowania kadłuba](images/painting-stages.jpg)
+
+*1: podkład (krok 2). 2: cały kadłub na pomarańczowo (krok 3). 3: niebieski pod linią wodną (krok 4). 4: listwa, pasy, pokład i okucia (kroki 5–8).*
+
 1. Przyklej pokład do kadłuba. Zaszpachluj spoinę i zeszlifuj ją na gładko, aż do ostrych krawędzi kadłuba, ale nie przez nie.
 2. Zatkaj otwory kawałkami wykałaczek. Nałóż podkład, przeszlifuj papierem 400 i nałóż podkład ponownie.
 3. Pomaluj cały kadłub na pomarańczowo, aż poniżej rowka linii wodnej. Zostaw na noc.
