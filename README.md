@@ -29,6 +29,7 @@ A 3D-printed display model of the sailing yacht *Czartoryski*, a steel Horn 30 r
 | [boat/print-no-paint](boat/print-no-paint) | Color print files, up to 4 colors per plate |
 | [boat/print-for-painting](boat/print-for-painting) | One-color print files, for a model you will paint |
 | [boat/stl](boat/stl) | Single parts, for other printers |
+| [boat/decals](boat/decals) | Name for the stern, as a decal |
 | [boat/sails](boat/sails) | Patterns for cloth sails (optional) |
 | [history](history) | A short history of the yacht, English and Polish. `read` is for the screen, `print` is for folding into a booklet. |
 | [instructions](instructions) | Illustrated booklet for the **earlier version** of the model |
@@ -48,7 +49,7 @@ Tough PLA (PLA+) suits every part, and the color version uses wood PLA for the p
 
 | Part | Print | Walls | Infill | Layer |
 |---|---|---|---|---|
-| Hull, deck side down | 1 | 4 | 20% | 0.12 mm |
+| Hull, deck side down | 1 | 4 | 20% | 0.12 mm, 0.08 mm at the side names |
 | Deck | 1 | 4 | 100% | 0.12 mm |
 | Mast, diagonal, flat | 2 | 4 | 100% | 0.16 mm |
 | Stand | 1 | 4 | 25% | 0.2 mm |

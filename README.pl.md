@@ -29,6 +29,7 @@ Model kolekcjonerski jachtu s/y *Czartoryski* do druku 3D. Pierwowzór to stalow
 | [boat/print-no-paint](boat/print-no-paint) | Pliki do druku w kolorze, do 4 kolorów na płytę |
 | [boat/print-for-painting](boat/print-for-painting) | Pliki w jednym kolorze, do modelu, który będzie malowany |
 | [boat/stl](boat/stl) | Pojedyncze części do innych drukarek |
+| [boat/decals](boat/decals) | Nazwa na rufę, jako kalkomania (po angielsku) |
 | [boat/sails](boat/sails) | Wykroje żagli z tkaniny (nieobowiązkowe, po angielsku) |
 | [history](history) | Krótka historia jachtu po polsku i angielsku. Pliki `read` są do czytania na ekranie, a `print` do wydruku i złożenia w książeczkę. |
 | [instructions](instructions) | Ilustrowana instrukcja do **wcześniejszej wersji** modelu |
@@ -48,7 +49,7 @@ Do wszystkich części nadaje się wzmocnione PLA (PLA+), a w wersji kolorowej k
 
 | Część | Sztuk | Ściany | Wypełnienie | Warstwa |
 |---|---|---|---|---|
-| Kadłub, pokładem do dołu | 1 | 4 | 20% | 0,12 mm |
+| Kadłub, pokładem do dołu | 1 | 4 | 20% | 0,12 mm, przy napisach na burtach 0,08 mm |
 | Pokład | 1 | 4 | 100% | 0,12 mm |
 | Maszt, po przekątnej, płasko | 2 | 4 | 100% | 0,16 mm |
 | Podstawka | 1 | 4 | 25% | 0,2 mm |

@@ -12,7 +12,7 @@ Hull, deck, 2 masts, stand, deckhouse walls, deckhouse roof, cockpit, cockpit pl
 
 | File | Filaments | Time | Weight |
 |---|---|---|---|
-| 1 Hull | Orange, blue | 27 h 23 min | 370 g |
+| 1 Hull | Orange, blue | 30 h 54 min | 376 g |
 | 2 Stand | Blue | 5 h 07 min | 261 g |
 | 3 Deck | Wood, brown, silver | 5 h 13 min | 84 g |
 | 4 Masts | Silver | 1 h 12 min | 25 g |
@@ -21,7 +21,7 @@ Hull, deck, 2 masts, stand, deckhouse walls, deckhouse roof, cockpit, cockpit pl
 | 7 Deckhouse roof and cockpit platform | Wood, brown, silver | 3 h 06 min | 48 g |
 | 8 Cockpit and compass | White, wood, silver, blue | 9 h 01 min | 137 g |
 
-In all: about 423 g blue, 269 g orange, 90 g silver, 85 g white, 67 g wood and 65 g brown. The files are set up for eSUN PLA+ and a wood PLA. In this version the windows, bands and names are blue rather than near black, and the skylight frames are brown rather than yellow.
+In all: about 424 g blue, 274 g orange, 90 g silver, 85 g white, 67 g wood and 65 g brown. The files are set up for eSUN PLA+ and a wood PLA. In this version the windows, bands and names are blue rather than near black, and the skylight frames are brown rather than yellow.
 
 **One-color version**, in [print-for-painting](print-for-painting): five plates, about 38 hours and 710 g of light gray.
 
@@ -40,6 +40,7 @@ Times and weights are slicer estimates.
 | Elastic rigging cord, 0.5 mm, 10 m | Rigging |
 | Round wooden stick, 1.5 mm, 50 mm | Flagstaff |
 | Paper flag, 16 x 10 mm, white above red | Stern |
+| Clear waterslide decal paper, for your printer, 1 sheet | [Name on the stern](decals) |
 | Self-adhesive felt, 150 x 250 mm | Under the stand |
 | 30-minute epoxy | All joints except the cord |
 | Thin super glue | Rigging cord |

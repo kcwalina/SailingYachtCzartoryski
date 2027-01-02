@@ -12,7 +12,7 @@ Kadłub, pokład, 2 maszty, podstawka, ściany nadbudówki, dach nadbudówki, ko
 
 | Plik | Filamenty | Czas | Masa |
 |---|---|---|---|
-| 1 Kadłub | Pomarańczowy, niebieski | 27 h 23 min | 370 g |
+| 1 Kadłub | Pomarańczowy, niebieski | 30 h 54 min | 376 g |
 | 2 Podstawka | Niebieski | 5 h 07 min | 261 g |
 | 3 Pokład | Drewno, brązowy, srebrny | 5 h 13 min | 84 g |
 | 4 Maszty | Srebrny | 1 h 12 min | 25 g |
@@ -21,7 +21,7 @@ Kadłub, pokład, 2 maszty, podstawka, ściany nadbudówki, dach nadbudówki, ko
 | 7 Dach nadbudówki i pokład kokpitu | Drewno, brązowy, srebrny | 3 h 06 min | 48 g |
 | 8 Kokpit i kompas | Biały, drewno, srebrny, niebieski | 9 h 01 min | 137 g |
 
-Razem: około 423 g niebieskiego, 269 g pomarańczowego, 90 g srebrnego, 85 g białego, 67 g drewna i 65 g brązowego. Pliki przygotowano dla filamentów eSUN PLA+ i PLA z dodatkiem drewna. W tej wersji okna, pasy i napisy są niebieskie, a nie prawie czarne, a ramy skyluków brązowe, a nie żółte.
+Razem: około 424 g niebieskiego, 274 g pomarańczowego, 90 g srebrnego, 85 g białego, 67 g drewna i 65 g brązowego. Pliki przygotowano dla filamentów eSUN PLA+ i PLA z dodatkiem drewna. W tej wersji okna, pasy i napisy są niebieskie, a nie prawie czarne, a ramy skyluków brązowe, a nie żółte.
 
 **Wersja w jednym kolorze**, folder [print-for-painting](print-for-painting): pięć płyt, około 38 godzin i 710 g jasnoszarego filamentu.
 
@@ -40,6 +40,7 @@ Czasy i masy to szacunki programu do cięcia modeli.
 | Elastyczna linka modelarska 0,5 mm, 10 m | Olinowanie |
 | Okrągły patyczek drewniany 1,5 mm, 50 mm | Flagsztok |
 | Papierowa flaga 16 x 10 mm, biel nad czerwienią | Rufa |
+| Przezroczysty papier do kalkomanii wodnej, do Twojej drukarki, 1 arkusz | [Nazwa na rufie](decals) |
 | Filc samoprzylepny 150 x 250 mm | Spód podstawki |
 | Klej epoksydowy 30-minutowy | Wszystkie połączenia oprócz linek |
 | Rzadki klej błyskawiczny | Linki |

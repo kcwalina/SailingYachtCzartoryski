@@ -65,6 +65,8 @@ Work with the masts lying down. The slot faces the back of the mast.
 
 ## On deck
 
+**Name on the stern.** Put on the [decal](decals) before the stern rail gets in the way: centered, 5 mm below the top edge of the hull. If you paint the model, do it before the clear coat.
+
 15. **Mast hoops.** One each side of the foremast hole.
 16. **Masts.** The slots face the stern, and the mast with the boom goes behind the deckhouse. Glue them into their holes, then sight from ahead and from the side until they stand upright and parallel. Tape them there overnight.
 

@@ -14,6 +14,7 @@ Everything you need to print and build the model. The sails are optional.
 | [print-no-paint](print-no-paint) | Color print files |
 | [print-for-painting](print-for-painting) | One-color print files |
 | [stl](stl) | Single parts, for other printers |
+| [decals](decals) | Name for the stern, as a decal |
 | [sails](sails) | Patterns for cloth sails |
 
 ## All the printed parts

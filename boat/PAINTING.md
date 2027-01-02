@@ -35,9 +35,9 @@ You need filler primer, fine spot putty, acrylic sprays for the large areas, sma
 3. Spray the whole hull orange, down past the waterline groove. Leave it overnight.
 4. Lay tape along the groove, on the orange side, and cover everything above it. Spray the bottom, keel and rudder dark blue. Peel the tape while the last coat is still soft.
 5. Cover the orange and paint the rail mahogany brown.
-6. Go over the sunken names and bands with the paint pen, on both sides and the stern. The round portholes stay orange.
+6. Go over the sunken names and bands with the paint pen, on both sides. The round portholes stay orange.
 7. Mask the rail and spray the deck tan. When it is dry, brush brown wash into the plank lines and wipe along the planks.
-8. Paint the skylights, winches and fittings, then finish with two coats of satin clear.
+8. Paint the skylights, winches and fittings. Put the [name decal](decals) on the stern, let it dry overnight, then finish with two coats of satin clear.
 
 ## Small parts
 

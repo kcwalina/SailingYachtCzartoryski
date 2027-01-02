@@ -65,6 +65,8 @@ Pracuj z masztami leżącymi na stole. Rowek jest z tyłu masztu.
 
 ## Na pokładzie
 
+**Nazwa na rufie.** Nałóż [kalkomanię](decals), zanim zacznie przeszkadzać kosz rufowy: na środku, 5 mm poniżej górnej krawędzi kadłuba. Jeśli malujesz model, zrób to przed lakierem bezbarwnym.
+
 15. **Pałąki przy maszcie.** Po jednym z każdej strony otworu fokmasztu.
 16. **Maszty.** Rowki są od strony rufy, a maszt z bomem stoi za nadbudówką. Wklej maszty w otwory i patrz z przodu i z boku, aż staną pionowo i równolegle. Unieruchom je taśmą na noc.
 

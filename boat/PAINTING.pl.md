@@ -35,9 +35,9 @@ Potrzebne będą: podkład wypełniający, drobna szpachlówka, farby akrylowe w
 3. Pomaluj cały kadłub na pomarańczowo, aż poniżej rowka linii wodnej. Zostaw na noc.
 4. Naklej taśmę wzdłuż rowka, po stronie pomarańczowej, i zakryj wszystko powyżej. Pomaluj dno, kil i ster na ciemnoniebiesko. Zdejmij taśmę, gdy ostatnia warstwa jest jeszcze miękka.
 5. Zakryj pomarańczowy i pomaluj listwę burtową na mahoniowy brąz.
-6. Wypełnij markerem wgłębione napisy i pasy na obu burtach i na rufie. Okrągłe bulaje zostają pomarańczowe.
+6. Wypełnij markerem wgłębione napisy i pasy na obu burtach. Okrągłe bulaje zostają pomarańczowe.
 7. Zamaskuj listwę i pomaluj pokład na jasny brąz. Gdy wyschnie, wprowadź pędzelkiem ciemny wash w linie między klepkami i przetrzyj wzdłuż klepek.
-8. Pomaluj skyluki, kabestany i okucia, a na koniec nałóż dwie warstwy lakieru satynowego.
+8. Pomaluj skyluki, kabestany i okucia. Nałóż [kalkomanię z nazwą](decals) na rufę, zostaw na noc, a na koniec nałóż dwie warstwy lakieru satynowego.
 
 ## Małe części
 

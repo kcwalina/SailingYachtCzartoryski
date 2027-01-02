@@ -14,6 +14,7 @@ Wszystko, czego potrzeba do wydrukowania i złożenia modelu. Żagle nie są obo
 | [print-no-paint](print-no-paint) | Pliki do druku w kolorze |
 | [print-for-painting](print-for-painting) | Pliki w jednym kolorze |
 | [stl](stl) | Pojedyncze części do innych drukarek |
+| [decals](decals) | Nazwa na rufę, jako kalkomania |
 | [sails](sails) | Wykroje żagli z tkaniny |
 
 ## Wszystkie drukowane części
